@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content=""/>
+  <title></title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer"/>
+  <link rel="stylesheet" href="assets/css/style.css"/>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-brand">
+      <img class="nav-logo" src="" alt=""/>
+      <span class="nav-name"></span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="academics.html">Academics</a>
+      <a href="admissions.html">Admissions</a>
+      <a href="contact.html">Contact</a>
+      <a href="admissions.html" class="btn btn-accent nav-cta">Apply Now</a>
+    </div>
+    <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </div>
+  <div class="nav-mobile">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="academics.html">Academics</a>
+    <a href="admissions.html">Admissions</a>
+    <a href="contact.html">Contact</a>
+    <a href="admissions.html" class="btn btn-accent">Apply Now</a>
+  </div>
+</nav>
+
+<div class="page-header">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Home</a> › <span>Admissions</span></div>
+    <h1>Admissions</h1>
+    <p>How to enrol your child for the <span class="adm-session"></span> academic session.</p>
+  </div>
+</div>
+
+<!-- ══ ADMISSIONS CLOSED BANNER (hidden when open) ══ -->
+<div class="adm-closed" style="background:#fef3cd; border-bottom:3px solid #f0c040; padding:20px 0;">
+  <div class="container" style="text-align:center;">
+    <strong>⚠️ Admissions are currently closed.</strong> Please check back soon or contact us to be added to our waitlist.
+  </div>
+</div>
+
+<!-- ══ ADMISSIONS OPEN CONTENT ══ -->
+<div class="adm-open">
+  <section class="section">
+    <div class="container">
+      <div class="grid-2">
+        <div>
+          <span class="section-label">How to Apply</span>
+          <h2 class="section-title">Enrolment Process</h2>
+          <span class="accent-line"></span>
+          <p style="margin-top:20px; margin-bottom:28px;">Follow these simple steps to secure your child's place at our school. We recommend applying early as spaces fill quickly.</p>
+          <div class="adm-steps">
+            <!-- populated by init.js -->
+          </div>
+        </div>
+        <div>
+          <div style="background:var(--light-bg); border-radius:12px; padding:32px;">
+            <h3 style="margin-bottom:20px;">Admission Details</h3>
+            <div style="display:flex; flex-direction:column; gap:16px;">
+              <div style="display:flex; align-items:flex-start; gap:14px;">
+                <span style="font-size:1.4rem;"><i class="fa-solid fa-calendar-days"></i></span>
+                <div>
+                  <strong style="display:block; margin-bottom:4px; font-size:0.9rem;">Academic Session</strong>
+                  <span class="adm-session" style="color:var(--primary); font-weight:600;"></span>
+                </div>
+              </div>
+              <div style="display:flex; align-items:flex-start; gap:14px;">
+                <span style="font-size:1.4rem;"><i class="fa-solid fa-wallet"></i></span>
+                <div>
+                  <strong style="display:block; margin-bottom:4px; font-size:0.9rem;">Application Fee</strong>
+                  <span class="adm-fee" style="color:var(--primary); font-weight:600;"></span>
+                </div>
+              </div>
+              <div style="display:flex; align-items:flex-start; gap:14px;">
+                <span style="font-size:1.4rem;"><i class="fa-solid fa-baby"></i></span>
+                <div>
+                  <strong style="display:block; margin-bottom:4px; font-size:0.9rem;">Age Range</strong>
+                  <span style="color:var(--primary); font-weight:600;">Creche (0–2) to Primary 6 (12)</span>
+                </div>
+              </div>
+              <div style="display:flex; align-items:flex-start; gap:14px;">
+                <span style="font-size:1.4rem;"><i class="fa-solid fa-file-lines"></i></span>
+                <div>
+                  <strong style="display:block; margin-bottom:4px; font-size:0.9rem;">Documents Required</strong>
+                  <span style="color:var(--text-muted); font-size:0.9rem;">Birth certificate, passport photograph, previous school report (if applicable)</span>
+                </div>
+              </div>
+            </div>
+            <div style="margin-top:24px; padding-top:20px; border-top:1px solid var(--border);">
+              <p class="adm-contact" style="font-size:0.9rem; margin-bottom:16px;"></p>
+              <a href="" class="btn btn-primary" style="width:100%; justify-content:center;" id="adm-wa-btn">
+                <i class="fab fa-whatsapp" style="margin-right: 10px;"></i>WhatsApp Us to Apply
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ══ FAQ ══ -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="text-center" style="margin-bottom:40px;">
+      <span class="section-label">Questions</span>
+      <h2 class="section-title">Frequently Asked</h2>
+      <span class="accent-line"></span>
+    </div>
+    <div style="max-width:720px; margin:0 auto;">
+      <details style="border:1px solid var(--border); border-radius:10px; padding:20px 24px; margin-bottom:12px; background:var(--white);">
+        <summary style="font-weight:600; cursor:pointer; color:var(--primary); list-style:none; display:flex; justify-content:space-between;">
+          What age does my child need to be to start Nursery 1?
+          <span style="color:var(--accent); font-size:1.2rem;">+</span>
+        </summary>
+        <p style="margin-top:14px;">Children entering Nursery 1 should be at least 3 years old by the start of the academic session in September.</p>
+      </details>
+      <details style="border:1px solid var(--border); border-radius:10px; padding:20px 24px; margin-bottom:12px; background:var(--white);">
+        <summary style="font-weight:600; cursor:pointer; color:var(--primary); list-style:none; display:flex; justify-content:space-between;">
+          Is there a school bus service?
+          <span style="color:var(--accent); font-size:1.2rem;">+</span>
+        </summary>
+        <p style="margin-top:14px;">Yes, we operate a school bus service covering several areas. Contact us to confirm if your area is included and to get the bus schedule.</p>
+      </details>
+      <details style="border:1px solid var(--border); border-radius:10px; padding:20px 24px; margin-bottom:12px; background:var(--white);">
+        <summary style="font-weight:600; cursor:pointer; color:var(--primary); list-style:none; display:flex; justify-content:space-between;">
+          Are school fees paid termly or annually?
+          <span style="color:var(--accent); font-size:1.2rem;">+</span>
+        </summary>
+        <p style="margin-top:14px;">School fees are paid at the beginning of each term. Discounts are available for full annual payment. Contact the school office for the current fee schedule.</p>
+      </details>
+      <details style="border:1px solid var(--border); border-radius:10px; padding:20px 24px; margin-bottom:12px; background:var(--white);">
+        <summary style="font-weight:600; cursor:pointer; color:var(--primary); list-style:none; display:flex; justify-content:space-between;">
+          Does the school offer after-school care?
+          <span style="color:var(--accent); font-size:1.2rem;">+</span>
+        </summary>
+        <p style="margin-top:14px;">Yes, we offer supervised after-school care until 5:30pm for working parents. An additional fee applies. Ask us for details when you visit.</p>
+      </details>
+      <details style="border:1px solid var(--border); border-radius:10px; padding:20px 24px; background:var(--white);">
+        <summary style="font-weight:600; cursor:pointer; color:var(--primary); list-style:none; display:flex; justify-content:space-between;">
+          Can I visit the school before applying?
+          <span style="color:var(--accent); font-size:1.2rem;">+</span>
+        </summary>
+        <p style="margin-top:14px;">Absolutely. We encourage all prospective parents to book a school tour. Contact us via WhatsApp or phone to arrange a convenient time.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CTA ══ -->
+<section class="cta-banner">
+  <div class="container">
+    <h2>Still Have Questions?</h2>
+    <p>Our admissions team is happy to help. Reach out to us via phone or WhatsApp.</p>
+    <a href="contact.html" class="btn btn-accent">Contact Admissions</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img class="footer-logo nav-logo" src="" alt=""/>
+        <p class="footer-tagline"></p>
+        <div class="footer-social">
+          <a href="" class="social-facebook" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="" class="social-instagram" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="" class="social-twitter" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="" class="social-youtube" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="academics.html">Academics</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a class="contact-phone"></a></li>
+          <li><a class="contact-email"></a></li>
+          <li><span class="contact-address"></span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span class="footer-year"></span> <span class="footer-name"></span>. All rights reserved.</span>
+      <span>Website by <a href="https://sebra.com.ng" target="_blank" rel="noopener">Sebra</a></span>
+    </div>
+  </div>
+</footer>
+
+<a href="" class="whatsapp-float" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+<script src="config.js"></script>
+<script src="assets/js/init.js"></script>
+<script>
+  /* Wire up the admissions WhatsApp button */
+  document.getElementById('adm-wa-btn').href =
+    `https://wa.me/${CLIENT.whatsapp}?text=Hello%2C%20I%20would%20like%20to%20apply%20for%20admission%20for%20the%20${encodeURIComponent(CLIENT.admissionsSession)}%20session.`;
+</script>
+</body>
+</html>
