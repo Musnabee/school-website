@@ -1,0 +1,132 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content=""/>
+  <title></title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer"/>
+  <link rel="stylesheet" href="assets/css/style.css"/>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-brand">
+      <img class="nav-logo" src="" alt=""/>
+      <span class="nav-name"></span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="academics.html">Academics</a>
+      <a href="admissions.html">Admissions</a>
+      <a href="fees.html">Fees</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="staff.html">Staff</a>
+      <a href="school-life.html">School Life</a>
+      <a href="news.html">News</a>
+      <a href="contact.html">Contact</a>
+      <a href="admissions.html" class="btn btn-accent nav-cta">Apply Now</a>
+    </div>
+    <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </div>
+  <div class="nav-mobile">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="academics.html">Academics</a>
+    <a href="admissions.html">Admissions</a>
+    <a href="fees.html">Fees</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="staff.html">Staff</a>
+    <a href="school-life.html">School Life</a>
+    <a href="news.html">News</a>
+    <a href="contact.html">Contact</a>
+    <a href="admissions.html" class="btn btn-accent">Apply Now</a>
+  </div>
+</nav>
+
+<div class="page-header">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Home</a> › <span>News</span></div>
+    <h1>School News</h1>
+    <p>Updates, announcements, and highlights from our school community.</p>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container">
+    <div class="grid-3 news-grid">
+      <!-- populated by init.js -->
+    </div>
+    <!-- Empty state -->
+    <div class="news-empty" style="text-align:center; padding:60px 20px; display:none;">
+      <div style="font-size:3rem; margin-bottom:16px;">📰</div>
+      <h3 style="margin-bottom:8px;">No news yet</h3>
+      <p>Check back soon for school updates and announcements.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CTA ══ -->
+<section class="cta-banner">
+  <div class="container">
+    <h2>Never Miss an Update</h2>
+    <p>Follow us on social media or contact us to join our parent WhatsApp broadcast list.</p>
+    <a href="contact.html" class="btn btn-accent">Get in Touch</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img class="footer-logo nav-logo" src="" alt=""/>
+        <p class="footer-tagline"></p>
+        <div class="footer-social">
+          <a href="" class="social-facebook" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="" class="social-instagram" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="" class="social-twitter" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+          <a href="" class="social-youtube" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="academics.html">Academics</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="staff.html">Staff</a>
+      <a href="school-life.html">School Life</a>
+      <a href="news.html">News</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a class="contact-phone"></a></li>
+          <li><a class="contact-email"></a></li>
+          <li><span class="contact-address"></span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span class="footer-year"></span> <span class="footer-name"></span>. All rights reserved.</span>
+      <span>Website by <a href="https://sebra.com.ng" target="_blank" rel="noopener">Sebra</a></span>
+    </div>
+  </div>
+</footer>
+
+<a href="" class="whatsapp-float" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+<script src="config.js"></script>
+<script src="assets/js/init.js"></script>
+<script>
+  /* Show empty state if no news */
+  if (!CLIENT.news || CLIENT.news.length === 0) {
+    document.querySelector('.news-empty').style.display = 'block';
+  }
+</script>
+</body>
+</html>

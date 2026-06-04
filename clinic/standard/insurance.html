@@ -1,0 +1,186 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content=""/>
+  <title></title>
+  <link rel="icon" href=""/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer"/>
+  <link rel="stylesheet" href="assets/css/style.css"/>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-brand">
+      <img class="nav-logo" src="" alt=""/>
+      <span class="nav-name"></span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="appointments.html">Appointments</a>
+      <a href="staff.html">Staff</a>
+      <a href="news.html">News</a>
+      <a href="insurance.html">Insurance</a>
+      <a href="contact.html">Contact</a>
+      <a href="appointments.html" class="btn btn-accent nav-cta">Book Now</a>
+    </div>
+    <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </div>
+  <div class="nav-mobile">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="appointments.html">Appointments</a>
+    <a href="staff.html">Staff</a>
+    <a href="news.html">News</a>
+    <a href="insurance.html">Insurance</a>
+    <a href="contact.html">Contact</a>
+    <a href="appointments.html" class="btn btn-accent">Book an Appointment</a>
+  </div>
+</nav>
+
+<div class="page-header">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Home</a> › <span>Insurance</span></div>
+    <h1>Insurance & HMOs</h1>
+    <p>We accept NHIS and major private HMO plans — your care should not depend on your wallet.</p>
+  </div>
+</div>
+
+<!-- ══ ACCEPTED HMOs ══ -->
+<section class="section">
+  <div class="container">
+    <div class="text-center" style="margin-bottom:48px;">
+      <span class="section-label">Accepted Plans</span>
+      <h2 class="section-title">HMOs We Accept</h2>
+      <span class="accent-line"></span>
+      <p class="section-sub" style="margin-top:16px;">Present your valid HMO card at registration. If you don't see your plan listed, call us — we may still be able to help.</p>
+    </div>
+    <div class="hmo-grid">
+      <!-- populated by init.js -->
+    </div>
+    <p style="text-align:center; color:var(--text-muted); font-size:0.85rem; margin-top:20px;">
+      Not sure if your plan is covered? <a href="contact.html" style="color:var(--primary); font-weight:600;">Contact us</a> and we'll confirm for you.
+    </p>
+  </div>
+</section>
+
+<!-- ══ PAYMENT METHODS ══ -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="grid-2" style="align-items:start;">
+      <div>
+        <span class="section-label">Payment Options</span>
+        <h2 class="section-title" style="font-size:1.8rem;">How to Pay</h2>
+        <span class="accent-line"></span>
+        <p style="margin-top:20px; margin-bottom:20px;">We make payment simple and flexible. Choose what works best for you — all prices are communicated upfront before treatment.</p>
+        <div class="payment-tags">
+          <!-- populated by init.js -->
+        </div>
+      </div>
+      <div>
+        <div style="background:var(--white); border-radius:12px; border:1px solid var(--border); padding:32px;">
+          <h3 style="margin-bottom:20px;">How HMO Works Here</h3>
+          <ul style="display:flex; flex-direction:column; gap:16px;">
+            <li style="display:flex; align-items:flex-start; gap:14px;">
+              <div style="width:32px; height:32px; min-width:32px; border-radius:50%; background:var(--primary); color:#fff; display:flex; align-items:center; justify-content:center; font-family:var(--font-head); font-size:0.9rem;">1</div>
+              <div>
+                <strong style="display:block; font-size:0.9rem; margin-bottom:2px;">Present Your Card</strong>
+                <span style="font-size:0.86rem; color:var(--text-muted);">Show your valid HMO card at the reception when you arrive.</span>
+              </div>
+            </li>
+            <li style="display:flex; align-items:flex-start; gap:14px;">
+              <div style="width:32px; height:32px; min-width:32px; border-radius:50%; background:var(--primary); color:#fff; display:flex; align-items:center; justify-content:center; font-family:var(--font-head); font-size:0.9rem;">2</div>
+              <div>
+                <strong style="display:block; font-size:0.9rem; margin-bottom:2px;">Verification</strong>
+                <span style="font-size:0.86rem; color:var(--text-muted);">Our team verifies your eligibility and active enrolment online.</span>
+              </div>
+            </li>
+            <li style="display:flex; align-items:flex-start; gap:14px;">
+              <div style="width:32px; height:32px; min-width:32px; border-radius:50%; background:var(--primary); color:#fff; display:flex; align-items:center; justify-content:center; font-family:var(--font-head); font-size:0.9rem;">3</div>
+              <div>
+                <strong style="display:block; font-size:0.9rem; margin-bottom:2px;">Pay Only Co-payment</strong>
+                <span style="font-size:0.86rem; color:var(--text-muted);">You only pay your plan's co-payment amount, if any. Your HMO covers the rest.</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SELF-PAY ══ -->
+<section class="section">
+  <div class="container">
+    <div style="max-width:680px; margin:0 auto; text-align:center;">
+      <span class="section-label">Self-Pay Patients</span>
+      <h2 class="section-title">No Insurance? No Problem.</h2>
+      <span class="accent-line"></span>
+      <p style="margin-top:20px; margin-bottom:28px;">We offer affordable, transparent pricing for self-paying patients. Consultation fees are communicated before you see the doctor, and there are no hidden charges. Ask our front desk for our current fee schedule.</p>
+      <a href="contact.html" class="btn btn-primary">Ask About Fees</a>
+    </div>
+  </div>
+</section>
+
+<section class="cta-banner">
+  <div class="container">
+    <h2>Not Sure About Your Coverage?</h2>
+    <p>Call or WhatsApp us and we'll help you check your HMO eligibility before your visit.</p>
+    <div style="display:flex; gap:14px; justify-content:center; flex-wrap:wrap;">
+      <a href="appointments.html" class="btn btn-accent">Book an Appointment</a>
+      <a href="contact.html" class="btn btn-outline-white">Contact Us</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img class="footer-logo nav-logo" src="" alt=""/>
+        <p class="footer-tagline"></p>
+        <div class="footer-social">
+          <a href="#" class="social-facebook"  aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-instagram" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-twitter"   aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+          <a href="#" class="social-youtube"   aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="appointments.html">Appointments</a></li>
+          <li><a href="staff.html">Staff</a></li>
+          <li><a href="insurance.html">Insurance</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a class="contact-phone-link contact-phone"></a></li>
+          <li><a class="contact-email-link contact-email"></a></li>
+          <li><span class="contact-address"></span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span class="footer-year"></span> <span class="footer-name"></span>. All rights reserved.</span>
+      <span>Website by <a href="https://sebra.com.ng" target="_blank" rel="noopener">Sebra</a></span>
+    </div>
+  </div>
+</footer>
+
+<a href="#" class="whatsapp-float" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+<script src="config.js"></script>
+<script src="assets/js/init.js"></script>
+</body>
+</html>

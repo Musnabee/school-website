@@ -1,0 +1,199 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content=""/>
+  <title></title>
+  <link rel="icon" href=""/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer"/>
+  <link rel="stylesheet" href="assets/css/style.css"/>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-brand">
+      <img class="nav-logo" src="" alt=""/>
+      <span class="nav-name"></span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="appointments.html">Appointments</a>
+      <a href="contact.html">Contact</a>
+      <a href="appointments.html" class="btn btn-accent nav-cta">Book Now</a>
+    </div>
+    <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </div>
+  <div class="nav-mobile">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="appointments.html">Appointments</a>
+    <a href="contact.html">Contact</a>
+    <a href="appointments.html" class="btn btn-accent">Book an Appointment</a>
+  </div>
+</nav>
+
+<div class="page-header">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Home</a> › <span>Appointments</span></div>
+    <h1>Book an Appointment</h1>
+    <p>Quick, simple, and no long waits — here's how to see a doctor at our clinic.</p>
+  </div>
+</div>
+
+<!-- ══ BOOKING SECTION ══ -->
+<section class="section">
+  <div class="container">
+    <div class="grid-2" style="align-items:start;">
+
+      <!-- Steps -->
+      <div>
+        <span class="section-label">How to Book</span>
+        <h2 class="section-title" style="font-size:1.8rem;">Simple Steps to See a Doctor</h2>
+        <span class="accent-line"></span>
+        <p style="margin-top:20px; margin-bottom:28px;">Getting an appointment takes just a few minutes. Follow these steps and we will have you seen as quickly as possible.</p>
+        <div class="appt-steps">
+          <!-- populated by init.js -->
+        </div>
+        <div class="walkin-badge">✓ Walk-ins Welcome</div>
+      </div>
+
+      <!-- Details card -->
+      <div style="background:var(--light-bg); border-radius:12px; padding:32px; border:1px solid var(--border);">
+        <h3 style="margin-bottom:24px;">Appointment Details</h3>
+
+        <!-- Opening hours -->
+        <div style="margin-bottom:28px;">
+          <h4 style="font-size:0.88rem; text-transform:uppercase; letter-spacing:0.08em; color:var(--text-muted); font-family:var(--font-body); margin-bottom:14px;">Opening Hours</h4>
+          <table class="hours-table">
+            <tbody class="hours-table-body">
+              <!-- populated by init.js -->
+            </tbody>
+          </table>
+        </div>
+
+        <!-- What to bring -->
+        <div style="margin-bottom:28px;">
+          <h4 style="font-size:0.88rem; text-transform:uppercase; letter-spacing:0.08em; color:var(--text-muted); font-family:var(--font-body); margin-bottom:14px;">What to Bring</h4>
+          <ul style="display:flex; flex-direction:column; gap:8px;">
+            <li style="display:flex; align-items:flex-start; gap:10px; font-size:0.9rem;"><span style="color:var(--accent); font-weight:700; flex-shrink:0;">✓</span> Any previous test results or medical records</li>
+            <li style="display:flex; align-items:flex-start; gap:10px; font-size:0.9rem;"><span style="color:var(--accent); font-weight:700; flex-shrink:0;">✓</span> Your HMO card (if applicable)</li>
+            <li style="display:flex; align-items:flex-start; gap:10px; font-size:0.9rem;"><span style="color:var(--accent); font-weight:700; flex-shrink:0;">✓</span> List of current medications</li>
+            <li style="display:flex; align-items:flex-start; gap:10px; font-size:0.9rem;"><span style="color:var(--accent); font-weight:700; flex-shrink:0;">✓</span> Valid ID (for new patients)</li>
+          </ul>
+        </div>
+
+        <a href="#" class="btn btn-primary" id="appt-wa-btn" style="width:100%; justify-content:center;">
+          <i class="fab fa-whatsapp"></i> Book via WhatsApp
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══ FAQ ══ -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="text-center" style="margin-bottom:40px;">
+      <span class="section-label">Questions</span>
+      <h2 class="section-title">Frequently Asked</h2>
+      <span class="accent-line"></span>
+    </div>
+    <div style="max-width:720px; margin:0 auto;">
+      <details style="border:1px solid var(--border); border-radius:10px; padding:20px 24px; margin-bottom:12px; background:var(--white);">
+        <summary style="font-weight:600; cursor:pointer; color:var(--primary); list-style:none; display:flex; justify-content:space-between;">
+          Do I need an appointment or can I walk in?
+          <span style="color:var(--accent); font-size:1.2rem;">+</span>
+        </summary>
+        <p style="margin-top:14px;">We welcome both walk-in patients and those with appointments. However, booking ahead guarantees your slot and reduces waiting time, especially for busy periods.</p>
+      </details>
+      <details style="border:1px solid var(--border); border-radius:10px; padding:20px 24px; margin-bottom:12px; background:var(--white);">
+        <summary style="font-weight:600; cursor:pointer; color:var(--primary); list-style:none; display:flex; justify-content:space-between;">
+          How long does a typical consultation take?
+          <span style="color:var(--accent); font-size:1.2rem;">+</span>
+        </summary>
+        <p style="margin-top:14px;">A standard consultation takes 15–30 minutes. If you need laboratory tests or a procedure on the same visit, allow up to an hour in total.</p>
+      </details>
+      <details style="border:1px solid var(--border); border-radius:10px; padding:20px 24px; margin-bottom:12px; background:var(--white);">
+        <summary style="font-weight:600; cursor:pointer; color:var(--primary); list-style:none; display:flex; justify-content:space-between;">
+          Do you accept HMO / health insurance?
+          <span style="color:var(--accent); font-size:1.2rem;">+</span>
+        </summary>
+        <p style="margin-top:14px;">Yes, we accept NHIS and several major private HMOs. Please bring your card and inform our front desk at registration. Contact us to confirm your specific plan is accepted.</p>
+      </details>
+      <details style="border:1px solid var(--border); border-radius:10px; padding:20px 24px; margin-bottom:12px; background:var(--white);">
+        <summary style="font-weight:600; cursor:pointer; color:var(--primary); list-style:none; display:flex; justify-content:space-between;">
+          Can I book for a child?
+          <span style="color:var(--accent); font-size:1.2rem;">+</span>
+        </summary>
+        <p style="margin-top:14px;">Absolutely. We see patients of all ages, from newborns to adults. When booking for a child, please provide the child's date of birth so we can ensure the right doctor is available.</p>
+      </details>
+      <details style="border:1px solid var(--border); border-radius:10px; padding:20px 24px; background:var(--white);">
+        <summary style="font-weight:600; cursor:pointer; color:var(--primary); list-style:none; display:flex; justify-content:space-between;">
+          What happens if I need to cancel or reschedule?
+          <span style="color:var(--accent); font-size:1.2rem;">+</span>
+        </summary>
+        <p style="margin-top:14px;">Please call or send a WhatsApp message at least 2 hours before your appointment. We will reschedule you to the next available slot at no charge.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CTA ══ -->
+<section class="cta-banner">
+  <div class="container">
+    <h2>Ready to See Us?</h2>
+    <p>Call, WhatsApp, or simply walk in — we are ready for you.</p>
+    <a href="contact.html" class="btn btn-accent">Get in Touch</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img class="footer-logo nav-logo" src="" alt=""/>
+        <p class="footer-tagline"></p>
+        <div class="footer-social">
+          <a href="#" class="social-facebook"  aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-instagram" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-twitter"   aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+          <a href="#" class="social-youtube"   aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="appointments.html">Appointments</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a class="contact-phone-link contact-phone"></a></li>
+          <li><a class="contact-email-link contact-email"></a></li>
+          <li><span class="contact-address"></span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span class="footer-year"></span> <span class="footer-name"></span>. All rights reserved.</span>
+      <span>Website by <a href="https://sebra.com.ng" target="_blank" rel="noopener">Sebra</a></span>
+    </div>
+  </div>
+</footer>
+
+<a href="#" class="whatsapp-float" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+<script src="config.js"></script>
+<script src="assets/js/init.js"></script>
+</body>
+</html>

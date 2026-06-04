@@ -1,0 +1,210 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content=""/>
+  <title></title>
+  <link rel="icon" href=""/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer"/>
+  <link rel="stylesheet" href="assets/css/style.css"/>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-brand">
+      <img class="nav-logo" src="" alt=""/>
+      <span class="nav-name"></span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="appointments.html">Appointments</a>
+      <a href="staff.html">Staff</a>
+      <a href="news.html">News</a>
+      <a href="insurance.html">Insurance</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="fees.html">Fees</a>
+      <a href="contact.html">Contact</a>
+      <a href="appointments.html" class="btn btn-accent nav-cta">Book Now</a>
+    </div>
+    <button class="nav-toggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="nav-mobile">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="appointments.html">Appointments</a>
+    <a href="staff.html">Staff</a>
+    <a href="news.html">News</a>
+    <a href="insurance.html">Insurance</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="fees.html">Fees</a>
+    <a href="contact.html">Contact</a>
+    <a href="appointments.html" class="btn btn-accent">Book an Appointment</a>
+  </div>
+</nav>
+
+<div class="page-header">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Home</a> › <span>Gallery</span></div>
+    <h1>Photo Gallery</h1>
+    <p>A look inside our clinic — our facilities, team, and the care we provide every day.</p>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container">
+    <div class="gallery-grid" id="gallery-grid">
+      <!-- populated by inline script below -->
+    </div>
+    <div class="gallery-empty" id="gallery-empty" style="display:none;">
+      <div class="icon"><i class="fa-solid fa-camera"></i></div>
+      <h3>Photos Coming Soon</h3>
+      <p>We're adding photos of our facilities. Check back shortly.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══ LIGHTBOX ══ -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+  <button class="lightbox-close" id="lb-close" aria-label="Close">✕</button>
+  <img class="lightbox-img" id="lb-img" src="" alt=""/>
+  <p class="lightbox-caption" id="lb-caption"></p>
+  <div class="lightbox-nav">
+    <button class="lb-btn" id="lb-prev">← Prev</button>
+    <button class="lb-btn" id="lb-next">Next →</button>
+  </div>
+</div>
+
+<section class="cta-banner">
+  <div class="container">
+    <h2>Come See It for Yourself</h2>
+    <p>Book a free clinic tour and experience our environment in person before your first appointment.</p>
+    <a href="contact.html" class="btn btn-accent">Book a Visit</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img class="footer-logo nav-logo" src="" alt=""/>
+        <p class="footer-tagline"></p>
+        <div class="footer-social">
+          <a href="#" class="social-facebook"  aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-instagram" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-twitter"   aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+          <a href="#" class="social-youtube"   aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="appointments.html">Appointments</a></li>
+          <li><a href="staff.html">Staff</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="fees.html">Fees</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a class="contact-phone-link contact-phone"></a></li>
+          <li><a class="contact-email-link contact-email"></a></li>
+          <li><span class="contact-address"></span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span class="footer-year"></span> <span class="footer-name"></span>. All rights reserved.</span>
+      <span>Website by <a href="https://sebra.com.ng" target="_blank" rel="noopener">Sebra</a></span>
+    </div>
+  </div>
+</footer>
+
+<a href="#" class="whatsapp-float" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+
+<script src="config.js"></script>
+<script src="assets/js/init.js"></script>
+<script>
+  /* Gallery + lightbox — runs after init.js */
+  const gallery = CLIENT.gallery || [];
+  const grid    = document.getElementById('gallery-grid');
+  const empty   = document.getElementById('gallery-empty');
+  const lb      = document.getElementById('lightbox');
+  const lbImg   = document.getElementById('lb-img');
+  const lbCap   = document.getElementById('lb-caption');
+  let current   = 0;
+
+  function esc(s) {
+    return String(s == null ? '' : s)
+      .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+  }
+
+  if (gallery.length === 0) {
+    empty.style.display = 'block';
+  } else {
+    grid.innerHTML = gallery.map((item, i) => `
+      <div class="gallery-item fade-in" data-index="${i}">
+        <img src="${esc(item.src)}" alt="${esc(item.caption)}" loading="lazy"/>
+        <div class="gallery-overlay">
+          <span class="gallery-caption">${esc(item.caption)}</span>
+        </div>
+      </div>`).join('');
+
+    /* Register new items with IntersectionObserver — fixes the school template fade-in bug */
+    if (typeof window._sebraObserveElements === 'function') {
+      window._sebraObserveElements(document.querySelectorAll('#gallery-grid .fade-in'));
+    }
+
+    grid.addEventListener('click', e => {
+      const item = e.target.closest('.gallery-item');
+      if (!item) return;
+      current = parseInt(item.dataset.index, 10);
+      showLightbox(current);
+    });
+  }
+
+  function showLightbox(i) {
+    lbImg.src = gallery[i].src;
+    lbImg.alt = gallery[i].caption;
+    lbCap.textContent = gallery[i].caption;
+    lb.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeLightbox() {
+    lb.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  document.getElementById('lb-close').addEventListener('click', closeLightbox);
+  document.getElementById('lb-prev').addEventListener('click', () => {
+    current = (current - 1 + gallery.length) % gallery.length;
+    showLightbox(current);
+  });
+  document.getElementById('lb-next').addEventListener('click', () => {
+    current = (current + 1) % gallery.length;
+    showLightbox(current);
+  });
+
+  document.addEventListener('keydown', e => {
+    if (!lb.classList.contains('open')) return;
+    if (e.key === 'Escape')     closeLightbox();
+    if (e.key === 'ArrowLeft')  { current = (current - 1 + gallery.length) % gallery.length; showLightbox(current); }
+    if (e.key === 'ArrowRight') { current = (current + 1) % gallery.length; showLightbox(current); }
+  });
+
+  lb.addEventListener('click', e => { if (e.target === lb) closeLightbox(); });
+</script>
+</body>
+</html>

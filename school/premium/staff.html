@@ -1,0 +1,178 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content=""/>
+  <title></title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer"/>
+  <link rel="stylesheet" href="assets/css/style.css"/>
+  <style>
+    .staff-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; }
+    .staff-card { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; text-align: center; transition: all 0.25s ease; }
+    .staff-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+    .staff-photo { width: 100%; height: 220px; object-fit: cover; background: var(--light-bg); display: flex; align-items: center; justify-content: center; font-size: 4rem; }
+    .staff-info { padding: 18px; }
+    .staff-info h3 { font-size: 1rem; margin-bottom: 4px; }
+    .staff-role { font-size: 0.82rem; color: var(--accent); font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; }
+    .staff-qual { font-size: 0.82rem; color: var(--text-muted); margin-top: 6px; }
+  </style>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-brand">
+      <img class="nav-logo" src="" alt=""/>
+      <span class="nav-name"></span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="academics.html">Academics</a>
+      <a href="admissions.html">Admissions</a>
+      <a href="fees.html">Fees</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="staff.html">Staff</a>
+      <a href="school-life.html">School Life</a>
+      <a href="news.html">News</a>
+      <a href="contact.html">Contact</a>
+      <a href="admissions.html" class="btn btn-accent nav-cta">Apply Now</a>
+    </div>
+    <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </div>
+  <div class="nav-mobile">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="academics.html">Academics</a>
+    <a href="admissions.html">Admissions</a>
+    <a href="fees.html">Fees</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="staff.html">Staff</a>
+    <a href="school-life.html">School Life</a>
+    <a href="news.html">News</a>
+    <a href="contact.html">Contact</a>
+    <a href="admissions.html" class="btn btn-accent">Apply Now</a>
+  </div>
+</nav>
+
+<div class="page-header">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Home</a> › <span>Our Staff</span></div>
+    <h1>Our Staff</h1>
+    <p>Meet the dedicated team behind our school's success.</p>
+  </div>
+</div>
+
+<!-- ══ LEADERSHIP ══ -->
+<section class="section">
+  <div class="container">
+    <div class="text-center" style="margin-bottom:48px;">
+      <span class="section-label">Leadership</span>
+      <h2 class="section-title">School Management</h2>
+      <span class="accent-line"></span>
+    </div>
+    <div class="grid-2" style="max-width:720px; margin:0 auto; gap:24px;">
+      <!-- Replace emoji placeholders with actual <img> tags when photos are available -->
+      <div class="staff-card fade-in">
+        <div class="staff-photo"><i class="fa-solid fa-user-tie"></i></div>
+        <div class="staff-info">
+          <h3>Mrs. Amina Bello</h3>
+          <div class="staff-role">Proprietress / Head Teacher</div>
+          <div class="staff-qual">B.Ed, M.Ed — 20 years experience</div>
+        </div>
+      </div>
+      <div class="staff-card fade-in">
+        <div class="staff-photo"><i class="fa-solid fa-user-tie"></i></div>
+        <div class="staff-info">
+          <h3>Mr. Chukwuemeka Obi</h3>
+          <div class="staff-role">Deputy Head Teacher</div>
+          <div class="staff-qual">NCE, B.Ed — 14 years experience</div>
+        </div>
+      </div>
+    </div>
+    <p style="text-align:center; color:var(--text-muted); font-size:0.88rem; margin-top:24px;">
+      ℹ️ <em>Replace the placeholder cards above with real staff photos and details in this HTML file.</em>
+    </p>
+  </div>
+</section>
+
+<!-- ══ TEACHING STAFF ══ -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="text-center" style="margin-bottom:48px;">
+      <span class="section-label">Our Teachers</span>
+      <h2 class="section-title">Qualified & Passionate Educators</h2>
+      <span class="accent-line"></span>
+      <p class="section-sub" style="margin-top:16px;">All our teachers hold recognised Nigerian teaching qualifications and undergo regular professional development to stay current with best practices.</p>
+    </div>
+    <div class="staff-grid">
+      <div class="staff-card fade-in"><div class="staff-photo"><i class="fa-solid fa-chalkboard-user"></i></div><div class="staff-info"><h3>Mrs. Halima Yusuf</h3><div class="staff-role">Nursery Class Teacher</div><div class="staff-qual">NCE — 8 years</div></div></div>
+      <div class="staff-card fade-in"><div class="staff-photo"><i class="fa-solid fa-chalkboard-user"></i></div><div class="staff-info"><h3>Mr. Sunday Adeyemi</h3><div class="staff-role">Primary 3 Teacher</div><div class="staff-qual">B.Ed — 10 years</div></div></div>
+      <div class="staff-card fade-in"><div class="staff-photo"><i class="fa-solid fa-chalkboard-user"></i></div><div class="staff-info"><h3>Mrs. Grace Nwosu</h3><div class="staff-role">Primary 5 Teacher</div><div class="staff-qual">B.Ed — 12 years</div></div></div>
+      <div class="staff-card fade-in"><div class="staff-photo"><i class="fa-solid fa-chalkboard-user"></i></div><div class="staff-info"><h3>Mr. Ibrahim Tanko</h3><div class="staff-role">ICT / Computer Studies</div><div class="staff-qual">HND, PGDE — 6 years</div></div></div>
+    </div>
+    <p style="text-align:center; color:var(--text-muted); font-size:0.88rem; margin-top:28px;">
+      ℹ️ <em>Add or remove staff cards to match the school's real staff list.</em>
+    </p>
+  </div>
+</section>
+
+<!-- ══ JOIN US ══ -->
+<section class="section">
+  <div class="container">
+    <div style="max-width:640px; margin:0 auto; text-align:center;">
+      <span class="section-label">Careers</span>
+      <h2 class="section-title">Join Our Team</h2>
+      <span class="accent-line"></span>
+      <p style="margin-top:20px; margin-bottom:28px;">We are always looking for passionate, qualified teachers and support staff who share our commitment to child development and educational excellence.</p>
+      <a href="contact.html" class="btn btn-primary">Send Your CV</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img class="footer-logo nav-logo" src="" alt=""/>
+        <p class="footer-tagline"></p>
+        <div class="footer-social">
+          <a href="" class="social-facebook" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="" class="social-instagram" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="" class="social-twitter" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+          <a href="" class="social-youtube" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="academics.html">Academics</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a class="contact-phone"></a></li>
+          <li><a class="contact-email"></a></li>
+          <li><span class="contact-address"></span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span class="footer-year"></span> <span class="footer-name"></span>. All rights reserved.</span>
+      <span>Website by <a href="https://sebra.com.ng" target="_blank" rel="noopener">Sebra</a></span>
+    </div>
+  </div>
+</footer>
+
+<a href="" class="whatsapp-float" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+<script src="config.js"></script>
+<script src="assets/js/init.js"></script>
+</body>
+</html>

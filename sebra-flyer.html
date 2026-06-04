@@ -1,0 +1,316 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Sebra — Website Flyer</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer"/>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Sora:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  font-family:'Sora',sans-serif;
+  background:#e8ecf5;
+  display:flex;align-items:center;justify-content:center;
+  min-height:100vh;padding:40px 20px;
+  -webkit-font-smoothing:antialiased;
+}
+
+.flyer{
+  width:680px;
+  background:#fff;
+  border-radius:24px;
+  overflow:hidden;
+  box-shadow:0 32px 80px rgba(12,36,97,.18);
+}
+
+/* ── HEADER ── */
+.flyer-head{
+  background:linear-gradient(135deg,#0c2461 0%,#1a3a8f 100%);
+  padding:44px 44px 36px;
+  position:relative;overflow:hidden;
+}
+.flyer-head::before{
+  content:'';position:absolute;top:-80px;right:-80px;
+  width:300px;height:300px;border-radius:50%;
+  background:radial-gradient(circle,rgba(232,180,74,.18) 0%,transparent 70%);
+}
+.flyer-head::after{
+  content:'';position:absolute;bottom:-60px;left:-40px;
+  width:200px;height:200px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.05) 0%,transparent 70%);
+}
+.head-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px;position:relative;z-index:2}
+.brand{display:flex;align-items:center;gap:10px}
+.brand-box{
+  width:40px;height:40px;border-radius:10px;
+  background:rgba(232,180,74,.2);border:1px solid rgba(232,180,74,.4);
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Instrument Serif',serif;color:#e8b44a;font-size:1.2rem;
+}
+.brand-name{font-size:1rem;font-weight:700;color:#fff;letter-spacing:-.01em}
+.brand-sub{font-size:.7rem;color:rgba(255,255,255,.5);margin-top:1px}
+.early-badge{
+  background:rgba(232,180,74,.2);border:1px solid rgba(232,180,74,.4);
+  color:#e8b44a;font-size:.68rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+  padding:5px 12px;border-radius:20px;
+}
+.flyer-h1{
+  font-family:'Instrument Serif',serif;
+  font-size:2.3rem;color:#fff;line-height:1.1;letter-spacing:-.02em;
+  margin-bottom:12px;position:relative;z-index:2;
+}
+.flyer-h1 em{font-style:italic;color:#e8b44a}
+.flyer-sub{font-size:.88rem;color:rgba(255,255,255,.65);line-height:1.7;position:relative;z-index:2;max-width:520px}
+
+/* ── TARGETS ── */
+.targets{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:0;border-bottom:1px solid #eef1f8;
+}
+.target{
+  padding:22px 28px;display:flex;align-items:center;gap:12px;
+  background:#f8faff;
+}
+.target:first-child{border-right:1px solid #eef1f8}
+.target-icon{font-size:1.8rem;flex-shrink:0}
+.target-name{font-size:.92rem;font-weight:600;color:#0c2461;margin-bottom:2px}
+.target-tags{font-size:.72rem;color:#5a6a8a;line-height:1.5}
+
+/* ── PACKAGES ── */
+.packages{padding:28px 44px;border-bottom:1px solid #eef1f8}
+.section-title{
+  font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;
+  color:#e8b44a;margin-bottom:18px;
+}
+.pkg-row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.pkg{
+  border:1.5px solid #eef1f8;border-radius:14px;
+  padding:18px 16px;position:relative;
+}
+.pkg.hot{border-color:#0c2461;background:#f5f8ff}
+.hot-tag{
+  position:absolute;top:-10px;left:50%;transform:translateX(-50%);
+  background:#0c2461;color:#fff;font-size:.62rem;font-weight:700;
+  letter-spacing:.06em;text-transform:uppercase;padding:3px 12px;border-radius:20px;white-space:nowrap;
+}
+.pkg-label{font-size:.65rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:#5a6a8a;margin-bottom:4px}
+.pkg-amount{font-family:'Instrument Serif',serif;font-size:1.5rem;color:#0c2461;line-height:1;margin-bottom:2px}
+.pkg-renewal{font-size:.68rem;color:#1a7f5a;font-weight:600;margin-bottom:8px}
+.pkg-pages{font-size:.7rem;color:#5a6a8a;margin-bottom:8px;padding-bottom:8px;border-bottom:1px solid #eef1f8}
+.pkg-f{display:flex;align-items:center;gap:5px;font-size:.7rem;color:#5a6a8a;margin-bottom:4px}
+.pkg-f .y{color:#1a7f5a;font-weight:700}
+.pkg-f .n{color:#d1d9e8}
+
+/* ── FEATURES ── */
+.features{padding:24px 44px;border-bottom:1px solid #eef1f8;background:#fafbff}
+.feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.feat-item{display:flex;align-items:flex-start;gap:8px}
+.feat-icon{font-size:1.1rem;flex-shrink:0;margin-top:1px}
+.feat-text{font-size:.76rem;color:#374151;line-height:1.45}
+.feat-text strong{display:block;font-weight:600;color:#0c2461;margin-bottom:1px}
+
+/* ── HOW ── */
+.how{padding:24px 44px;border-bottom:1px solid #eef1f8}
+.how-steps{display:flex;gap:0;position:relative}
+.how-steps::before{
+  content:'';position:absolute;top:16px;left:16px;right:16px;height:1px;
+  background:#eef1f8;z-index:0;
+}
+.how-step{flex:1;text-align:center;position:relative;z-index:1;padding:0 6px}
+.how-num{
+  width:32px;height:32px;border-radius:50%;
+  background:#0c2461;color:#fff;
+  font-size:.8rem;font-weight:700;
+  display:flex;align-items:center;justify-content:center;
+  margin:0 auto 8px;
+}
+.how-step p{font-size:.7rem;color:#5a6a8a;line-height:1.45}
+.how-step strong{display:block;font-size:.76rem;font-weight:600;color:#0c2461;margin-bottom:2px}
+
+/* ── CTA ── */
+.cta{
+  background:linear-gradient(135deg,#0c2461 0%,#1a3a8f 100%);
+  padding:28px 44px;
+  display:flex;align-items:center;justify-content:space-between;gap:20px;
+}
+.cta-left h3{font-family:'Instrument Serif',serif;font-size:1.3rem;color:#fff;margin-bottom:4px}
+.cta-left p{font-size:.78rem;color:rgba(255,255,255,.6);line-height:1.5}
+.cta-right{flex-shrink:0}
+.cta-btn{
+  background:#e8b44a;color:#fff;
+  font-family:'Sora',sans-serif;font-weight:700;font-size:.82rem;
+  padding:12px 24px;border-radius:10px;
+  display:flex;align-items:center;gap:8px;
+  white-space:nowrap;
+}
+.cta-wa{font-size:.72rem;color:rgba(255,255,255,.5);margin-top:6px;text-align:center}
+
+/* ── FOOTER ── */
+.flyer-footer{
+  padding:14px 44px;
+  display:flex;align-items:center;justify-content:space-between;
+  border-top:1px solid #eef1f8;
+  background:#f8faff;
+}
+.flyer-footer p{font-size:.68rem;color:#9aa5be}
+.flyer-footer .url{font-size:.72rem;font-weight:600;color:#0c2461}
+.target-icon i{font-size:1.8rem;color:#0c2461}
+.feat-icon i{font-size:1.1rem;color:#0c2461}
+.cta-btn i{font-size:.9rem}
+</style>
+</head>
+<body>
+<div class="flyer">
+
+  <!-- HEADER -->
+  <div class="flyer-head">
+    <div class="head-top">
+      <div class="brand">
+        <div class="brand-box">S</div>
+        <div>
+          <div class="brand-name">Sebra</div>
+          <div class="brand-sub">by abbati.ng</div>
+        </div>
+      </div>
+      <div class="early-badge"><i class="fa-solid fa-bolt"></i> First 50 clients — discounted</div>
+    </div>
+    <div class="flyer-h1">Professional websites for<br/>Nigerian <em>schools & clinics</em></div>
+    <div class="flyer-sub">Domain included · Free hosting · Ready in 7 days · No monthly fees</div>
+  </div>
+
+  <!-- WHO -->
+  <div class="targets">
+    <div class="target">
+      <div class="target-icon"><i class="fa-solid fa-school"></i></div>
+      <div>
+        <div class="target-name">Private Schools</div>
+        <div class="target-tags">Nursery · Primary · Secondary · Islamic · Montessori</div>
+      </div>
+    </div>
+    <div class="target">
+      <div class="target-icon"><i class="fa-solid fa-hospital"></i></div>
+      <div>
+        <div class="target-name">Clinics & Pharmacies</div>
+        <div class="target-tags">General · Dental · Eye · Maternity · Pharmacy</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PACKAGES -->
+  <div class="packages">
+    <div class="section-title">Packages — Domain & Hosting Always Included</div>
+    <div class="pkg-row">
+      <div class="pkg">
+        <div class="pkg-label">Starter</div>
+        <div class="pkg-amount">₦80,000</div>
+        <div class="pkg-renewal">+ ₦15,000/yr from year 2</div>
+        <div class="pkg-pages">5 pages · .com.ng domain</div>
+        <div class="pkg-f"><span class="y">✓</span> WhatsApp button</div>
+        <div class="pkg-f"><span class="y">✓</span> Mobile responsive</div>
+        <div class="pkg-f"><span class="n">✗</span> Contact form</div>
+        <div class="pkg-f"><span class="n">✗</span> Gallery</div>
+      </div>
+      <div class="pkg hot">
+        <div class="hot-tag">Most Popular</div>
+        <div class="pkg-label">Standard</div>
+        <div class="pkg-amount">₦120,000</div>
+        <div class="pkg-renewal">+ ₦15,000/yr from year 2</div>
+        <div class="pkg-pages">8 pages · .com.ng domain</div>
+        <div class="pkg-f"><span class="y">✓</span> WhatsApp button</div>
+        <div class="pkg-f"><span class="y">✓</span> Contact form</div>
+        <div class="pkg-f"><span class="y">✓</span> Google Maps</div>
+        <div class="pkg-f"><span class="n">✗</span> Gallery</div>
+      </div>
+      <div class="pkg">
+        <div class="pkg-label">Premium</div>
+        <div class="pkg-amount">₦150,000</div>
+        <div class="pkg-renewal">+ ₦30,000/yr from year 2</div>
+        <div class="pkg-pages">10 pages · .ng domain</div>
+        <div class="pkg-f"><span class="y">✓</span> WhatsApp button</div>
+        <div class="pkg-f"><span class="y">✓</span> Contact form + Maps</div>
+        <div class="pkg-f"><span class="y">✓</span> Photo gallery</div>
+        <div class="pkg-f"><span class="y">✓</span> Fees/services table</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FEATURES -->
+  <div class="features">
+    <div class="section-title">What Every Website Includes</div>
+    <div class="feat-grid">
+      <div class="feat-item">
+        <div class="feat-icon"><i class="fa-solid fa-globe"></i></div>
+        <div class="feat-text"><strong>Your own domain</strong>yourschool.com.ng registered for year 1</div>
+      </div>
+      <div class="feat-item">
+        <div class="feat-icon"><i class="fa-solid fa-bolt"></i></div>
+        <div class="feat-text"><strong>Free hosting</strong>Cloudflare global CDN — fast & always on</div>
+      </div>
+      <div class="feat-item">
+        <div class="feat-icon"><i class="fa-solid fa-lock"></i></div>
+        <div class="feat-text"><strong>SSL security</strong>Padlock in browser, trusted by Google</div>
+      </div>
+      <div class="feat-item">
+        <div class="feat-icon"><i class="fa-solid fa-mobile-screen"></i></div>
+        <div class="feat-text"><strong>Mobile-first design</strong>Looks great on all phones & tablets</div>
+      </div>
+      <div class="feat-item">
+        <div class="feat-icon"><i class="fab fa-whatsapp"></i></div>
+        <div class="feat-text"><strong>WhatsApp button</strong>Parents/patients contact you instantly</div>
+      </div>
+      <div class="feat-item">
+        <div class="feat-icon"><i class="fa-solid fa-circle-check"></i></div>
+        <div class="feat-text"><strong>50% to start</strong>Pay half upfront, balance on delivery</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- HOW IT WORKS -->
+  <div class="how">
+    <div class="section-title">How It Works — 4 Simple Steps</div>
+    <div class="how-steps">
+      <div class="how-step">
+        <div class="how-num">1</div>
+        <strong>Contact us</strong>
+        <p>WhatsApp or call to discuss your needs & choose a package</p>
+      </div>
+      <div class="how-step">
+        <div class="how-num">2</div>
+        <strong>Pay 50% deposit</strong>
+        <p>Work begins immediately after deposit</p>
+      </div>
+      <div class="how-step">
+        <div class="how-num">3</div>
+        <strong>We build it</strong>
+        <p>Send us your logo & content — site ready in 7 days</p>
+      </div>
+      <div class="how-step">
+        <div class="how-num">4</div>
+        <strong>Go live</strong>
+        <p>Approve, pay balance, and your website is live</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div class="cta">
+    <div class="cta-left">
+      <h3>Ready to get your website?</h3>
+      <p>We respond within the hour during business hours.<br/>First 50 clients get discounted setup pricing.</p>
+    </div>
+    <div class="cta-right">
+      <div class="cta-btn"><i class="fab fa-whatsapp"></i> WhatsApp Us Now</div>
+      <div class="cta-wa">wa.me/2348000000000</div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="flyer-footer">
+    <p>© 2025 Sebra Ltd · Professional web services</p>
+    <div class="url">sebra.com.ng</div>
+  </div>
+
+</div>
+</body>
+</html>
